@@ -11,7 +11,7 @@ const ItemDetails = () =>{
         <div className="container">
             <div className="row">
                     <div className="col">SL No</div>
-                    <div className="col-6">Description</div>
+                    <div className="col-5">Description</div>
                     <div className="col">Unit Price</div>
                     <div className="col">Qty</div>
                     <div className="col">Net Amount</div>
